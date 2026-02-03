@@ -43,7 +43,7 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 ## Prioritization of the use cases, functional/non-functional requirements
 
 | Case | Description | Priority | Reasoning |
-|-----------|-----|-------------|----------|-----------|
+|-----------|-------------|----------|-----------|
 | UC1 | User selects a daily mood from a list of emotions | High | Main business requirement needed for the app to track moods. |
 | FR1 | User can select a mood from list such as happy, sad, tired, awake, stressed, calm | High | One of the business requirements. |
 | FR2 | The software stores and saves the selection with the date | High | Part of the business requirement needed to track moods over time. |
