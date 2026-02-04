@@ -27,8 +27,8 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
   * FR7: List all past moods with their dates in order.
   * FR8: Display the notes associated with the mood entries.
 * UC5: Manage mood and note entries.
-  * FR9: User can delete a previously selected mood or typed note.
-  * FR10: User can edit a previously selected mood or typed note.
+  * FR9: User can edit a previously selected mood and note.
+  * FR10: User can delete a previously selected mood and note.
 
 ## Non-functional requirements (NFR)
 * NFR1: Robustness. The software should continue to function property when met with invalid inputs.
@@ -38,7 +38,8 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 * You have to use dotnet latest version (10 currently)
 
 ## Prototype
-* Link to prototype: 
+<img width="975" height="628" alt="image" src="https://github.com/user-attachments/assets/8f1120bd-22af-40ef-80f9-1c39ef6c2a17" />
+* Made in Excalidraw
 
 ## Prioritization of the use cases, functional/non-functional requirements
 
@@ -57,6 +58,6 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 | FR7 | List all past moods with their dates in order. | Medium | Allows reviewing mood history. |
 | FR8 | Display the notes associated with the mood entries. | Low | Further dive into reviewing history to support trends. |
 | UC5 | Manage mood and note entries. | Low | Not required for the software to function, but supports correcting mistakes. |
-| FR9 | User can delete a previously selected mood or typed note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
-| FR10 | User can edit a previously selected mood or typed note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
+| FR9 | User can edit a previously selected mood and note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
+| FR10 | User can delete a previously selected mood and note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
 | NFR1 | Robustness. The software should continue to function property when met with invalid inputs. | High | Ensures app is usable without getting stuck. |
