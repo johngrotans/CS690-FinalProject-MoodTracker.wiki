@@ -11,7 +11,7 @@ Later, Ethan gets a notification about an upcoming therapy session. He realizes 
 As Ethan reflects on his day, he realizes he wants to be more aware of his mental well-being. “If I had a simple way to log my mood, track patterns, and jot down thoughts, I’d understand myself better,” he resolves.
 
 ## Business Requirement (BR)
-* BR1: Create a console software that allows a user to record daily moods, track patterns over time, and add short notes to better understand moods and be aware of mental well-being.
+* BR1: Create a console-based program that allows a user to record daily moods, track patterns over time, and add short notes to better understand moods and be aware of mental well-being.
 
 ## Use Cases (UC) & Functional Requirements (FR)
 * UC1: Log daily mood.
@@ -35,7 +35,7 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 
 ## Constraints
 * The UI will be console-based.
-* You have to use dotnet latest version (10 currently)
+* You have to use dotnet latest version (10 currently).
 
 ## Prototype
 <img width="975" height="628" alt="image" src="https://github.com/user-attachments/assets/8f1120bd-22af-40ef-80f9-1c39ef6c2a17" />
@@ -54,10 +54,10 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 | UC3 | Add notes to mood entries. | Medium | Another business requirement that expands on the mood selected.
 | FR5 | User can enter a short note after selecting a mood. | Medium | Adds additional insight to the selected mood. |
 | FR6 | The software stores and saves the note linked to the mood. | Medium | Needed to be able to recall the entered notes. |
-| UC4 | Review mood and note history. | Medium | Allows reflection on moods and supports seeing trends. |
-| FR7 | List all past moods with their dates in order. | Medium | Allows reviewing mood history. |
-| FR8 | Display the notes associated with the mood entries. | Low | Further dive into reviewing history to support trends. |
-| UC5 | Manage mood and note entries. | Low | Not required for the software to function, but supports correcting mistakes. |
+| UC4 | Review mood and note history. | Medium | This helps quickly notice patterns without having to manually review entries. |
+| FR7 | List all past moods with their dates in order. | Medium | See mood history in an organized list. |
+| FR8 | Display the notes associated with the mood entries. | Low | Further dive into detailed history to see trends. |
+| UC5 | Manage mood and note entries. | Low | Not required for the program to function, but supports correcting mistakes. |
 | FR9 | User can edit a previously selected mood and note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
 | FR10 | User can delete a previously selected mood and note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
-| NFR1 | Robustness. The software should continue to function property when met with invalid inputs. | High | Ensures app is usable without getting stuck. |
+| NFR1 | Robustness. The software should continue to function property when met with invalid inputs. | High | Ensures program is usable without getting stuck. |
