@@ -11,27 +11,27 @@ Later, Ethan gets a notification about an upcoming therapy session. He realizes 
 As Ethan reflects on his day, he realizes he wants to be more aware of his mental well-being. “If I had a simple way to log my mood, track patterns, and jot down thoughts, I’d understand myself better,” he resolves.
 
 ## Business Requirement (BR)
-* BR1: Create a console software that allows a user to record daily moods, track patterns over time, and add short notes to better understand moods.
+* BR1: Create a console software that allows a user to record daily moods, track patterns over time, and add short notes to better understand moods and be aware of mental well-being.
 
 ## Use Cases (UC) & Functional Requirements (FR)
-* UC1: User selects a daily mood from a list of emotions.
-  * FR1: User can select a mood from list such as happy, sad, tired, awake, stressed, calm.
+* UC1: Log daily mood.
+  * FR1: User can select a mood from a list such as happy, sad, tired, awake, stressed, calm.
   * FR2: The software stores and saves the selected mood along with the date.
-* UC2: Track mood patterns to see trends over time.
-  * FR3: The software displays a list of moods inputed and the number of times each mood was selected.
+* UC2: Analyze mood trends and patterns.
+  * FR3: The software displays the total count of each mood that was selected.
   * FR4: The software displays the most frequently selected mood.
-* UC3: User can add a note with the mood selection.
+* UC3: Add notes to mood entries.
   * FR5: User can enter a short note after selecting a mood.
   * FR6: The software stores and saves the note linked to the mood.
-* UC4: User can view past moods and notes.
+* UC4: Review mood and note history.
   * FR7: List all past moods with their dates in order.
   * FR8: Display the notes associated with the mood entries.
-* UC5: User can delete or edit entries.
+* UC5: Manage mood and note entries.
   * FR9: User can delete a previously selected mood or typed note.
   * FR10: User can edit a previously selected mood or typed note.
 
 ## Non-functional requirements (NFR)
-* NFR1: Robustness. The software shall handle invalid inputs or unexpected actions without crashing.
+* NFR1: Robustness. The software should continue to function property when met with invalid inputs.
 
 ## Constraints
 * The UI will be console-based.
@@ -44,19 +44,19 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 
 | Case | Description | Priority | Reasoning |
 |-----------|-------------|----------|-----------|
-| UC1 | User selects a daily mood from a list of emotions | High | Main business requirement needed for the app to track moods. |
-| FR1 | User can select a mood from list such as happy, sad, tired, awake, stressed, calm | High | One of the business requirements. |
-| FR2 | The software stores and saves the selection with the date | High | Part of the business requirement needed to track moods over time. |
-| UC2 | Track mood patterns to see trends over time | Medium | Software would work without it, but it is a business requirement. |
-| FR3 | The software displays list of moods and the number of times they were selected | Medium | Helps with trends and part of requirement. |
-| FR4 | The software displays the most common mood | Medium | Helps with patterns. |
-| UC3 | User can add a note with the mood selection | Medium | Part of the requirement but main mood tracking would not be impacted. |
-| FR5 | User can add a note after the mood is selected | Medium | Part of the requirement. |
-| FR6 | The software stores and saves the note | Medium | Needed to save the notes. |
-| UC4 | User can view past moods and notes | Medium | The software will still work without this. |
-| FR7 | User can view a list of all past moods with dates | Medium | The software will still work without this. |
-| FR8 | User can view all notes linked to moods | Medium | The software will still work without this. |
-| UC5 | User can delete or edit entries | Low | Not required for basic tracking, but nice for corrections. |
-| FR9 | User can delete a mood or note | Low | Not required for basic tracking, but nice for corrections. |
-| FR10 | User can edit a mood or note | Low | Not required for basic tracking, but nice for corrections. |
-| NFR1 | Robustness: software handles invalid inputs or unexpected actions without crashing | High | Ensures app is usable without crashing. |
+| UC1 | Log daily mood. | High | Main business requirement needed for the software to track moods. |
+| FR1 | User can select a mood from list such as happy, sad, tired, awake, stressed, calm. | High | Core functionality of the software. |
+| FR2 | The software stores and saves the selected mood along with the date. | High | Recording this data is necessary for the requirements to work. |
+| UC2 | Analyze mood trends and patterns. | Medium | One of the business requirements to identify trends. |
+| FR3 | The software displays the total count of each mood that was selected. | Medium | Part of the requirement to see mood patterns. |
+| FR4 | The software displays the most frequently selected mood. | Low | Another data point that could help with recognizing trends. |
+| UC3 | Add notes to mood entries. | Medium | Another business requirement that expands on the mood selected.
+| FR5 | User can enter a short note after selecting a mood. | Medium | Adds additional insight to the selected mood. |
+| FR6 | The software stores and saves the note linked to the mood. | Medium | Needed to be able to recall the entered notes. |
+| UC4 | Review mood and note history. | Medium | Allows reflection on moods and supports seeing trends. |
+| FR7 | List all past moods with their dates in order. | Medium | Allows reviewing mood history. |
+| FR8 | Display the notes associated with the mood entries. | Low | Further dive into reviewing history to support trends. |
+| UC5 | Manage mood and note entries. | Low | Not required for the software to function, but supports correcting mistakes. |
+| FR9 | User can delete a previously selected mood or typed note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
+| FR10 | User can edit a previously selected mood or typed note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
+| NFR1 | Robustness. The software should continue to function property when met with invalid inputs. | High | Ensures app is usable without getting stuck. |
