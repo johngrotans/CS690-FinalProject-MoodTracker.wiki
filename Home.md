@@ -15,23 +15,23 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 
 ## Use Cases (UC) & Functional Requirements (FR)
 * UC1: Log daily mood.
-  * FR1: User can select a mood from a list such as happy, sad, tired, awake, stressed, calm.
-  * FR2: The software stores and saves the selected mood along with the date.
+  * [FR1: User can select a mood from a list such as happy, sad, tired, awake, stressed, calm.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/1)
+  * [FR2: The software stores and saves the selected mood along with the date.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/2)
 * UC2: Analyze mood trends and patterns.
-  * FR3: The software displays the total count of each mood that was selected.
-  * FR4: The software displays the most frequently selected mood.
+  * [FR3: The software displays the total count of each mood that was selected.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/3)
+  * [FR4: The software displays the most frequently selected mood.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/4)
 * UC3: Add notes to mood entries.
-  * FR5: User can enter a short note after selecting a mood.
-  * FR6: The software stores and saves the note linked to the mood.
+  * [FR5: User can enter a short note after selecting a mood.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/5)
+  * [FR6: The software stores and saves the note linked to the mood.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/6)
 * UC4: Review mood and note history.
-  * FR7: List all past moods with their dates in order.
-  * FR8: Display the notes associated with the mood entries.
+  * [FR7: List all past moods with their dates in order.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/7)
+  * [FR8: Display the notes associated with the mood entries.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/8)
 * UC5: Manage mood and note entries.
-  * FR9: User can edit a previously selected mood and note.
-  * FR10: User can delete a previously selected mood and note.
+  * [FR9: User can edit a previously selected mood and note.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/9)
+  * [FR10: User can delete a previously selected mood and note.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/10)
 
 ## Non-functional requirements (NFR)
-* NFR1: Robustness. The software should continue to function property when met with invalid inputs.
+* [NFR1: Robustness. The software should continue to function property when met with invalid inputs.](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/issues/11)
 
 ## Constraints
 * The UI will be console-based.
