@@ -62,14 +62,17 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 | FR10 | User can delete a previously selected mood and note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
 | NFR1 | Robustness. The software should continue to function property when met with invalid inputs. | High | Ensures program is usable without getting stuck. |
 
-## Domain model in class diagram
-<img width="755" height="585" alt="image" src="https://github.com/user-attachments/assets/726c4331-7370-44d4-a665-fa02a338b258" />
+## Domain model class diagram
+<img width="369" height="286" alt="image" src="https://github.com/user-attachments/assets/9552b159-f392-4af4-8908-47dd5975f8a9" />
 * Made in Visual Paradigm Online
 
-## Activity diagram 
+## Activity diagrams 
+<img width="1572" height="977" alt="image" src="https://github.com/user-attachments/assets/9d77a8f6-58f5-4aaa-9772-fcdeb86df891" />
 * Made in Visual Paradigm Online
 
 ## UI Design
+<img width="975" height="471" alt="image" src="https://github.com/user-attachments/assets/e5ed71b9-cc79-410b-b1bf-ceaf07ce71fc" />
+* Made in Excalidraw
 
 ## Architecture
 * Made in Excalidraw
