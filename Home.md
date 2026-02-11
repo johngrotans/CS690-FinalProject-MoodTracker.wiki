@@ -67,11 +67,11 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 * Made in Visual Paradigm Online
 
 ## Activity diagrams 
-<img width="1572" height="977" alt="image" src="https://github.com/user-attachments/assets/9d77a8f6-58f5-4aaa-9772-fcdeb86df891" />
+<img width="1772" height="977" alt="image" src="https://github.com/user-attachments/assets/9d77a8f6-58f5-4aaa-9772-fcdeb86df891" />
 * Made in Visual Paradigm Online
 
 ## UI Design
-<img width="975" height="471" alt="image" src="https://github.com/user-attachments/assets/e5ed71b9-cc79-410b-b1bf-ceaf07ce71fc" />
+<img width="775" height="271" alt="image" src="https://github.com/user-attachments/assets/e5ed71b9-cc79-410b-b1bf-ceaf07ce71fc" />
 * Made in Excalidraw
 
 ## Architecture
