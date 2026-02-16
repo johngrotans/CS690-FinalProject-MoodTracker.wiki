@@ -75,6 +75,6 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 * Made in Excalidraw
 
 ## Architecture
-<img width="1702" height="1095" alt="image" src="https://github.com/user-attachments/assets/4913a8cb-a60a-42a6-9a2a-5e47c297240c" />
+<img width="1827" height="1095" alt="image" src="https://github.com/user-attachments/assets/fbf2c312-c818-4ee7-af07-59b2ac8dfefe" />
 
 * Made in Excalidraw
