@@ -63,7 +63,7 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 | NFR1 | Robustness. The software should continue to function property when met with invalid inputs. | High | Ensures program is usable without getting stuck. |
 
 ## Domain model class diagram
-<img width="1470" height="815" alt="image" src="https://github.com/user-attachments/assets/bc53a2cd-6650-411d-9f6d-98c3704fdbe6" />
+<img width="1467" height="825" alt="image" src="https://github.com/user-attachments/assets/e04cad16-0416-43e4-9b71-ebf456907e4b" />
 * Made in Visual Paradigm Online
 
 ## Activity diagrams 
