@@ -37,7 +37,7 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 * The UI will be console-based.
 * You have to use dotnet latest version (10 currently).
 
-[[Prototype]]
+[[## Prototype]]
 
 ## Prioritization of the use cases, functional/non-functional requirements
 
