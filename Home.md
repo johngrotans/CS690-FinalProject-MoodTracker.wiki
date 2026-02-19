@@ -64,8 +64,8 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 
 [[Domain model class diagram]]
 
-[## Activity diagrams](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/wiki/Activity-diagrams)
+[[Activity diagrams]]
 
-[## UI Design](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/wiki/UI-Design(
+[[UI Design]]
 
-[## Architecture](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/wiki/Architecture)
+[[Architecture]]
