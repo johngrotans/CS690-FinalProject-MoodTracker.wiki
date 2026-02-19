@@ -62,18 +62,10 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 | FR10 | User can delete a previously selected mood and note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
 | NFR1 | Robustness. The software should continue to function property when met with invalid inputs. | High | Ensures program is usable without getting stuck. |
 
-## Domain model class diagram
-<img width="967" height="525" alt="image" src="https://github.com/user-attachments/assets/e04cad16-0416-43e4-9b71-ebf456907e4b" />
-* Made in Visual Paradigm Online
+[## Domain model class diagram](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/wiki/Domain-model-class-diagram)
 
-## Activity diagrams 
-<img width="864" height="418" alt="image" src="https://github.com/user-attachments/assets/4f8890ad-b2bd-4792-9d28-64e5b4c44c38" />
-* Made in Visual Paradigm Online
+[## Activity diagrams](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/wiki/Activity-diagrams)
 
-## UI Design
-<img width="775" height="271" alt="image" src="https://github.com/user-attachments/assets/e5ed71b9-cc79-410b-b1bf-ceaf07ce71fc" />
-* Made in Excalidraw
+[## UI Design](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/wiki/UI-Design(
 
-## Architecture
-<img width="527" height="295" alt="image" src="https://github.com/user-attachments/assets/fbf2c312-c818-4ee7-af07-59b2ac8dfefe" />
-* Made in Excalidraw
+[## Architecture](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/wiki/Architecture)
