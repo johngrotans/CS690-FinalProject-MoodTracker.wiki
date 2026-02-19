@@ -62,7 +62,7 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 | FR10 | User can delete a previously selected mood and note. | Low | Supports undoing mistakes for data accuracy, but not required for basic functionality. |
 | NFR1 | Robustness. The software should continue to function property when met with invalid inputs. | High | Ensures program is usable without getting stuck. |
 
-[## Domain model class diagram](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/wiki/Domain-model-class-diagram)
+[[Domain model class diagram]]
 
 [## Activity diagrams](https://github.com/johngrotans/CS690-FinalProject-MoodTracker/wiki/Activity-diagrams)
 
