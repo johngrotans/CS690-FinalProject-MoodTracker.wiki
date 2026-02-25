@@ -6,21 +6,21 @@ This document describes how to replicate the development environment for this pr
 
 ### Clone the repository locally
 * Run the following command to clone it locally
-* * `git clone https://github.com/johngrotans/CS690-FinalProject-MoodTracker`
+  * `git clone https://github.com/johngrotans/CS690-FinalProject-MoodTracker`
 
 ### Testing
 * CD into the solution folder
-* * `cd MoodTrackerProject`
+  * `cd MoodTrackerProject`
 * Run the test command
-* * `dotnet test` 
+  * `dotnet test` 
 
 If you can see the tests passing, you successfully have the development environment.
 
 ### Running
 * Go inside the project directory
-* * `cd MoodTrackerProject` CD into solution
-* * `cd MoodTracker` CD into project
-* * `dotnet run`
+  * `cd MoodTrackerProject` CD into solution
+  * `cd MoodTracker` CD into project
+  * `dotnet run`
 
 ### Development
 The repository is protected so you can not directly commit to the main branch. Please follow the steps to contribute to the project:
@@ -32,6 +32,6 @@ The repository is protected so you can not directly commit to the main branch. P
 
 ### Making a release
 * Inside the solution directory
-* * `dotnet publish`
-* * z`ip -r MoodTrackerProject.zip *` to create the zip file of the executables
+  * `dotnet publish`
+  * z`ip -r MoodTrackerProject.zip *` to create the zip file of the executables
 * Create a new release in GitHub with the appropriate version number and notes
