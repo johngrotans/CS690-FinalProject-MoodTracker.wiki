@@ -11,11 +11,11 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 <img width="265" height="192" alt="image" src="https://github.com/user-attachments/assets/ea8e3938-d877-4777-89fa-490e4b048d22" />
 
 * Select option 2 to view mood statistics:
-
+  * Work in progress.
 * Select option 3 to view mood history:
-
+  * Work in progress.
 * Select option 4 to manage mood entries:
-
+  * Work in progress.
 * Select option 5 to exit the program.
 <img width="180" height="80" alt="image" src="https://github.com/user-attachments/assets/fa32e2c4-1ac2-4aed-bf4a-80d06308d761" />
 
