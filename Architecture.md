@@ -1,3 +1,3 @@
-<img width="895" height="825" alt="image" src="https://github.com/user-attachments/assets/51b44175-702b-4398-a0cf-7db556979e7b" />
+<img width="1155" height="1080" alt="image" src="https://github.com/user-attachments/assets/8a9dbe3a-1c6d-40a1-8056-d094531e2da2" />
 
 * Made in Excalidraw
