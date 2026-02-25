@@ -49,9 +49,9 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 | UC2 | Analyze mood trends and patterns. | Medium | One of the business requirements to identify trends. |
 | FR3 | The software displays the total count of each mood that was selected. | Medium | Part of the requirement to see mood patterns. |
 | FR4 | The software displays the most frequently selected mood. | Low | Another data point that could help with recognizing trends. |
-| UC3 | Add notes to mood entries. | Medium | Another business requirement that expands on the mood selected.
-| FR5 | User can enter a short note after selecting a mood. | Medium | Adds additional insight to the selected mood. |
-| FR6 | The software stores and saves the note linked to the mood. | Medium | Needed to be able to recall the entered notes. |
+| UC3 | Add notes to mood entries. | High | Another business requirement that expands on the mood selected.
+| FR5 | User can enter a short note after selecting a mood. | High | Adds additional insight to the selected mood. |
+| FR6 | The software stores and saves the note linked to the mood. | High | Needed to be able to recall the entered notes. |
 | UC4 | Review mood and note history. | Medium | This helps quickly notice patterns without having to manually review entries. |
 | FR7 | List all past moods with their dates in order. | Medium | See mood history in an organized list. |
 | FR8 | Display the notes associated with the mood entries. | Low | Further dive into detailed history to see trends. |
