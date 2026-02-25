@@ -1,3 +1,3 @@
-<img width="967" height="525" alt="image" src="https://github.com/user-attachments/assets/e04cad16-0416-43e4-9b71-ebf456907e4b" />
+<img width="940" height="960" alt="image" src="https://github.com/user-attachments/assets/2b17e7a5-dc74-4f8b-870d-d7a984f365bc" />
 
 * Made in Visual Paradigm Online
