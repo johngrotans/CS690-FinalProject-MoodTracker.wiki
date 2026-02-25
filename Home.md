@@ -67,3 +67,9 @@ As Ethan reflects on his day, he realizes he wants to be more aware of his menta
 ## [UI design](UI-design)
 
 ## [Architecture](Architecture)
+
+## [Deployment documentation](Deployment-Documentation)
+
+## [Developer documentation](Developer-Documentation)
+
+## [User documentation](User-Documentation)
