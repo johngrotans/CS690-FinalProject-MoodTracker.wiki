@@ -5,7 +5,7 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 
 ### Usage
 * You will see a menu to select an option:
-<img width="285" height="245" alt="image" src="https://github.com/user-attachments/assets/19a8330d-7b23-4b18-b2de-4feea15f15cd" />
+<img width="185" height="145" alt="image" src="https://github.com/user-attachments/assets/19a8330d-7b23-4b18-b2de-4feea15f15cd" />
 
 * Select option 1 to log your daily mood (with or without adding a note):
 
