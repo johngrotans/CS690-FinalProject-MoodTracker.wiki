@@ -17,5 +17,5 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 * Select option 4 to manage mood entries:
 
 * Select option 5 to exit the program.
-<img width="180" height="100" alt="image" src="https://github.com/user-attachments/assets/fa32e2c4-1ac2-4aed-bf4a-80d06308d761" />
+<img width="180" height="80" alt="image" src="https://github.com/user-attachments/assets/fa32e2c4-1ac2-4aed-bf4a-80d06308d761" />
 
