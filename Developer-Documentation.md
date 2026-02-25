@@ -33,5 +33,5 @@ The repository is protected so you can not directly commit to the main branch. P
 ### Making a release
 * Inside the solution directory
   * `dotnet publish`
-  * z`ip -r MoodTrackerProject.zip *` to create the zip file of the executables
-* Create a new release in GitHub with the appropriate version number and notes
+  * `zip -r MoodTrackerProject.zip *` to create the zip file of the executables.
+* Create a new release in GitHub with the appropriate version number and notes.
