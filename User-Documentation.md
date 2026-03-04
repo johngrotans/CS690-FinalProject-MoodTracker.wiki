@@ -13,7 +13,10 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 * After selecting a mood you will be prompted to add a note or press Enter to skip:
   * Use the note to jot down additional thoughts related to the mood selected.
 <img width="380" height="27" alt="image" src="https://github.com/user-attachments/assets/99133c80-160b-4b11-a6f4-7ee6d336ffde" />
-  
+
+* The entries can viewed in the mood-entries.txt file within the project folder.
+
+----------------------------------------------------------
 * Select option 2 to view mood statistics:
   * Work in progress.
 * Select option 3 to view mood history:
