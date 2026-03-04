@@ -11,7 +11,7 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 <img width="265" height="192" alt="image" src="https://github.com/user-attachments/assets/ea8e3938-d877-4777-89fa-490e4b048d22" />
 
 * After selecting a mood you will be prompted to add a note or press Enter to skip:
-<img width="220" height="140" alt="image" src="https://github.com/user-attachments/assets/a83e99b1-a20c-4a53-a1e8-ee71b35c1057" />
+<img width="120" height="140" alt="image" src="https://github.com/user-attachments/assets/a83e99b1-a20c-4a53-a1e8-ee71b35c1057" />
   * Use the note to jot down additional thoughts related to the mood selected.
 
 * Select option 2 to view mood statistics:
