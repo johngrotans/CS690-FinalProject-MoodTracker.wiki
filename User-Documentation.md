@@ -15,7 +15,7 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 <img width="380" height="27" alt="image" src="https://github.com/user-attachments/assets/99133c80-160b-4b11-a6f4-7ee6d336ffde" />
   
   * A message will be displayed to indicate the entry was saved successfully.
-<img width="302" height="22" alt="image" src="https://github.com/user-attachments/assets/066255a1-5aac-4f52-99d0-e49a6869142d" />
+<img width="282" height="22" alt="image" src="https://github.com/user-attachments/assets/066255a1-5aac-4f52-99d0-e49a6869142d" />
 
 * The entries can viewed in the mood-entries.txt file within the project folder.
 
