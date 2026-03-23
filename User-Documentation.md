@@ -5,17 +5,17 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 
 ### Usage
 * You will see a menu to select an option:
-<img width="185" height="145" alt="image" src="https://github.com/user-attachments/assets/19a8330d-7b23-4b18-b2de-4feea15f15cd" />
+<img width="249" height="143" alt="image" src="https://github.com/user-attachments/assets/12c218d8-b766-40c8-a4fa-f5d9fd63d5c6" />
 
 * Select option 1 to log your daily mood:
-<img width="265" height="192" alt="image" src="https://github.com/user-attachments/assets/ea8e3938-d877-4777-89fa-490e4b048d22" />
+<img width="245" height="156" alt="image" src="https://github.com/user-attachments/assets/b2383b44-2e7e-46f0-87ae-dac6707c76c3" />
 
 * After selecting a mood you will be prompted to add a note or press Enter to skip:
   * Use the note to jot down additional thoughts related to the mood selected.
-<img width="380" height="27" alt="image" src="https://github.com/user-attachments/assets/99133c80-160b-4b11-a6f4-7ee6d336ffde" />
+<img width="259" height="53" alt="image" src="https://github.com/user-attachments/assets/82075a31-bc07-44a4-af2a-24a66df06c83" />
   
   * A message will be displayed to indicate the entry was saved successfully.
-<img width="282" height="22" alt="image" src="https://github.com/user-attachments/assets/066255a1-5aac-4f52-99d0-e49a6869142d" />
+<img width="193" height="51" alt="image" src="https://github.com/user-attachments/assets/34f6a3e2-2b03-43bd-830b-60f08d4791fb" />
 
 * The entries can viewed in the mood-entries.txt file within the project folder or by selecting option 3 (see below).
 
