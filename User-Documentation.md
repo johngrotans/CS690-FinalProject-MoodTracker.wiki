@@ -27,8 +27,9 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 
 * Select option 4 to manage mood entries:
   * Choose option 1 to edit the entry. Choose option 2 to delete the entry. Choose option 3 to return to the main menu.
-<img width="245" height="151" alt="image" src="https://github.com/user-attachments/assets/211ceaec-06db-488e-aef0-4b5e5d3768e4" />
+<img width="248" height="152" alt="image" src="https://github.com/user-attachments/assets/f4909417-3c20-4636-84dd-8da39ab544d3" />
+  * Enter the ID of the entry to edit or delete it:
+<img width="230" height="18" alt="image" src="https://github.com/user-attachments/assets/3f4147d3-4f3b-4679-94a6-5e099b3f4cc7" />
 
 * Select option 5 to exit the program.
-<img width="180" height="80" alt="image" src="https://github.com/user-attachments/assets/fa32e2c4-1ac2-4aed-bf4a-80d06308d761" />
-
+<img width="180" height="52" alt="image" src="https://github.com/user-attachments/assets/9225092c-bd56-4807-b5c2-b0c58d3c4ba6" />
