@@ -24,7 +24,7 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 
 -----
 * Select option 3 to view mood history:
-<img width="245" height="101" alt="image" src="https://github.com/user-attachments/assets/a155268a-e3bb-4364-bee0-d7536b5aeb06" />
+<img width="245" height="100" alt="image" src="https://github.com/user-attachments/assets/06c5e6d7-dcd1-4ef2-89c7-d9889363937d" />
 
 -----
 * Select option 4 to manage mood entries:
