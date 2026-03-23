@@ -19,7 +19,6 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 
 * The entries can viewed in the mood-entries.txt file within the project folder or by selecting option 3 (see below).
 
-----------------------------------------------------------
 * Select option 2 to view mood statistics:
 <img width="246" height="102" alt="image" src="https://github.com/user-attachments/assets/99812f44-cfc8-4587-83cd-cda03e166057" />
 
