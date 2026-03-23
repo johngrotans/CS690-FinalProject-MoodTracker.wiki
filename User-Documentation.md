@@ -18,19 +18,19 @@ You can follow the steps in the [deployment document](https://github.com/johngro
 <img width="193" height="51" alt="image" src="https://github.com/user-attachments/assets/34f6a3e2-2b03-43bd-830b-60f08d4791fb" />
 
 * The entries can viewed in the mood-entries.txt file within the project folder or by selecting option 3 (see below).
-
+---
 * Select option 2 to view mood statistics:
 <img width="246" height="102" alt="image" src="https://github.com/user-attachments/assets/99812f44-cfc8-4587-83cd-cda03e166057" />
-
+---
 * Select option 3 to view mood history:
 <img width="245" height="101" alt="image" src="https://github.com/user-attachments/assets/a155268a-e3bb-4364-bee0-d7536b5aeb06" />
-
+---
 * Select option 4 to manage mood entries:
   * Choose option 1 to edit the entry. Choose option 2 to delete the entry. Choose option 3 to return to the main menu.
 <img width="248" height="152" alt="image" src="https://github.com/user-attachments/assets/f4909417-3c20-4636-84dd-8da39ab544d3" />
 
 * Enter the ID of the entry to edit or delete it:
 <img width="230" height="18" alt="image" src="https://github.com/user-attachments/assets/3f4147d3-4f3b-4679-94a6-5e099b3f4cc7" />
-
+---
 * Select option 5 to exit the program.
 <img width="180" height="52" alt="image" src="https://github.com/user-attachments/assets/9225092c-bd56-4807-b5c2-b0c58d3c4ba6" />
