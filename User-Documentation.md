@@ -17,7 +17,7 @@ You can follow the steps in the [deployment document](https://github.com/johngro
   * A message will be displayed to indicate the entry was saved successfully.
 <img width="193" height="51" alt="image" src="https://github.com/user-attachments/assets/34f6a3e2-2b03-43bd-830b-60f08d4791fb" />
 
-* The entries can viewed in the mood-entries.txt file within the project folder or by selecting option 3 (see below).
+* The entries can viewed in the `mood-entries.txt` file within the project folder or by selecting option 3 (see below).
 * NOTE: Do not manually edit or modify `mood-entries.txt`.
 -----
 * Select option 2 to view mood statistics:
